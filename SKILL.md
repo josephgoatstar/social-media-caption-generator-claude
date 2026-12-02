@@ -90,6 +90,7 @@ Format → deliverable map (details in `references/formats.md`):
 | Story (IG/TikTok) | Frame-by-frame plan: on-screen text per frame + sticker per frame + link/CTA frame |
 | Discord announcement | Formatted message (markdown, ping strategy, timestamps) + optional short teaser for socials |
 | Text post | Native text for Threads/X/FB/Discord |
+| Talking-head script | Script restructured onto the 6-beat spine (`formats.md`) with timestamps, B-roll/text cues, word count + caption |
 
 ## STEP 3 — Engineer each piece (the craft loop)
 

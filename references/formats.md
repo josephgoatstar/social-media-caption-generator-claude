@@ -66,6 +66,25 @@ Frame N — CTA frame: [text]   | Sticker: link "[sticker label]"
 - Repurposing a reel/post into a story: "New post 👀" is weak — tease the payoff
   ("I almost didn't post this one") + share the post sticker.
 
+## Talking-head scripts (creator on camera + B-roll)
+When the user sends a script, restructure it onto this spine. Each beat answers ONE
+question; any sentence that doesn't answer the current beat's question gets cut or moved.
+
+| Beat | Viewer's question | Time | Rules |
+|---|---|---|---|
+| 1. Hook | "Why should I stop?" | 0–3 s | Start mid-thought, on camera. Use a claim, a contrast, or a specific result. No "hey guys" and no name intro. Put keyword + place in the on-screen text. |
+| 2. Open loop | "Wait, what?" | 3–6 s | Pose the question the video answers ("so what do we actually do?"), then answer it IMMEDIATELY in the next beat. |
+| 3. Answer | "Show me." | 6–16 s | Rapid list matched to B-roll, one cut per item. The cuts are the re-hooks. |
+| 4. Proof + who | "Is this legit? Who are you?" | ~8 s | The name intro goes HERE, paired with a real number. |
+| 5. Why | "Why does it matter to me?" | ≤ 10 s | One idea, phrased about "you", not "I pride myself". Riskiest beat, so cover it with people-laughing B-roll. |
+| 6. Ask | "What do I do now?" | ~6 s | One action, low pressure, and say where the link is. |
+
+- Target 110–140 spoken words (~45–55 s). Count words: ~2.5 words/sec.
+- Mark `[ON CAM]` / `[B-ROLL: …]` / `[TEXT: …]` cues so the edit follows the script.
+- Flag unverifiable superlatives ("first ever", "only", "biggest"). Commenters will name
+  a counterexample and the credibility hit outlasts the hook. Swap in a real number.
+- Keep the user's own phrasing wherever it already works. Restructure, don't rewrite.
+
 ## Discord announcements
 See `discord.md`. Build principle: headline → why it matters → bolded details with
 timestamps → ONE action → ping last.
