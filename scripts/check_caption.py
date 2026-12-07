@@ -172,7 +172,7 @@ def check(text, platform, fmt):
         if len(raw_urls) > 1:
             results.append(("WARN", f"{len(raw_urls)} raw URLs — mask with [text](url) or wrap in <>"))
 
-    if "[placeholder]" in lower or re.search(r"\[[A-Z][A-Z _/]+\]", body):
+    if "[placeholder]" in lower or re.search(r"\[[A-Z][A-Z _/@]+\]", body):
         results.append(("INFO", "Contains [PLACEHOLDER] values to fill in"))
     return results
 

@@ -20,7 +20,7 @@ Everything below is copy-paste ready.
 | 2 | **Section headers:** ⟡ + lowercase label | `⟡ the vibe` · `⟡ the deets` · `⟡ the party` |
 | 3 | **Feature bullets:** ✦ (already ours, keep it) | `✦ ` |
 | 4 | **Details block:** fixed emoji keys, same order every time | see §3 |
-| 5 | **Sign-off:** divider + mission line | `⊹ ⟡ keep socal whimsical ⟡ ⊹` |
+| 5 | **Sign-off:** divider + mission line | `⊹ ⟡ keep socal whimsical ⟡ ⊹` (alt: `⊹ ⟡ keep whimsy alive ⟡ ⊹`) |
 
 Community/meme posts use at least #3 and #5.
 
@@ -118,6 +118,7 @@ main character energy    party's forming           respawn at the next one
 **Signature phrases (rotate):**
 ```
 keep socal whimsical
+keep whimsy alive          (Joseph's own sign-off; fine in the ⊹ ⟡ … ⟡ ⊹ frame)
 spreading whimsy one friend at a time
 come solo, leave with a party
 ```
